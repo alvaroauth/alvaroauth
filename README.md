@@ -1,3 +1,11 @@
+<h1 align="center">Proyectos</h1>
+
+<p align="center">
+  <a href="https://github.com/alvaroauth/Proyecto-Hospital"><img src="./assets/projects/Proyecto-Hospital.svg" width="49%" alt="Proyecto Hospital: gestión de comidas del Hospital Sor María Ludovica (Proyecto de Software)"></a>
+  <a href="https://github.com/alvaroauth/CEF-Actividades"><img src="./assets/projects/CEF-Actividades.svg" width="49%" alt="CEF Actividades: gestión de actividades (Ingeniería de Software 2), colaborador"></a>
+  <a href="https://github.com/alvaroauth/ProyectoDotNet-Segunda-Entrega"><img src="./assets/projects/CentroEventos.svg" width="49%" alt="Centro Eventos: reservas de eventos deportivos (Seminario .NET)"></a>
+</p>
+
 <h1 align="center">Licenciatura en Sistemas, UNLP</h1>
 
 ## Primer año
