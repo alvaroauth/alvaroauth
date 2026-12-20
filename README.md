@@ -1,6 +1,6 @@
-# Álvaro Aufmuth
+<h1 align="center">Álvaro Aufmuth<br><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/oscuro/nombre.svg"><img src="./assets/cards/claro/nombre.svg" width="320" alt=""></picture></h1>
 
-Licenciatura en Sistemas · UNLP
+<p align="center">Licenciatura en Sistemas · UNLP</p>
 
 ## Proyectos
 
