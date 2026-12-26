@@ -60,4 +60,5 @@
 
 <p>
 <a href="https://github.com/alvaroauth/ICPC"><picture><source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="./assets/azulejos/oscuro/icpc.svg"><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="./assets/azulejos/oscuro/icpc.svg" width="49.5%"><source media="(min-width: 1012px)" srcset="./assets/azulejos/claro/icpc.svg" width="49.5%"><img src="./assets/azulejos/claro/icpc.svg" width="400" alt="ICPC: Codeforces, CSES y Notebook"></picture></a>
+<a href="https://github.com/alvaroauth/La-Joyita"><picture><source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="./assets/azulejos/oscuro/la-joyita.svg"><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="./assets/azulejos/oscuro/la-joyita.svg" width="49.5%"><source media="(min-width: 1012px)" srcset="./assets/azulejos/claro/la-joyita.svg" width="49.5%"><img src="./assets/azulejos/claro/la-joyita.svg" width="400" alt="La Joyita: Notebook para programación competitiva"></picture></a>
 </p>
